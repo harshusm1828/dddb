@@ -1,0 +1,11 @@
+pandas
+seaborn
+scikit-learn
+xgboost
+lightgbm
+optuna
+catboost
+jupyter
+numpy
+matplotlib
+joblib
