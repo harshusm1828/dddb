@@ -1,3 +1,12 @@
+---
+title: Heart Disease Prediction
+emoji: ❤️
+colorFrom: red
+colorTo: indigo
+sdk: docker
+app_port: 7860
+---
+
 # ❤️ Heart Disease Prediction using Ensemble Machine Learning
 
 > A machine learning project focused on predicting the presence of heart disease using advanced ensemble learning techniques, hyperparameter optimization, and exploratory data analysis.
