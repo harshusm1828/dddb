@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.vercel
+
+# Local archive backups
+.venv.zip

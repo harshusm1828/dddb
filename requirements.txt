@@ -1,11 +1,8 @@
+fastapi
+uvicorn
 pandas
-seaborn
+numpy
 scikit-learn
 xgboost
 lightgbm
-optuna
-catboost
-jupyter
-numpy
-matplotlib
 joblib
